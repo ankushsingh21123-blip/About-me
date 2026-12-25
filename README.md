@@ -1,74 +1,85 @@
-Ankush Singh
+# Ankush Singh
 
 AI Builder | Technology Enthusiast | Scaler School of Technology | BITS Data Science
 
 I am a passionate technology enthusiast focused on building AI-powered, scalable systems that solve real-world problems. My goal is to create high-impact solutions in artificial intelligence, hyperlocal commerce, robotics, and automation by combining strong technical foundations with practical execution and innovation.
 
-Education 🎓
+## Education 🎓
 
-• Computer Science – Scaler School of Technology
-• BS in Data Science – BITS Pilani
-• Schooling – Bhashyam Institutions, Hyderabad (School Top Ranker)
-• Currently based in Bangalore
+- Computer Science – Scaler School of Technology
+- BS in Data Science – BITS Pilani
+- Schooling – Bhashyam Institutions, Hyderabad (School Top Ranker)
+- Currently based in Bangalore
 
-Academic Achievements :
+## Academic Achievements :
 
-• 10/10 GPA – School Top Ranker
-• 92% in Class 12
-• 96 Percentile in JEE Mains
-• EAMCET Rank – 8357
-• Winner – Mathematics Ramanujan Competition
-• Winner – Multiple Robotics Competitions
+- 10/10 GPA – School Top Ranker
+- 92% in Class 12
+- 96 Percentile in JEE Mains
+- EAMCET Rank – 8357
+- Winner – Mathematics Ramanujan Competition
+- Winner – Multiple Robotics Competitions
 
-Projects:
+## Try my projects
 
-• Axon – A drone mapping platform leveraging photogrammetry and autonomous computer vision to generate 3D digital twins for structural anomaly detection.
-• Viber AI – A fully autonomous multi-agent LLM platform that manages the complete software lifecycle, generating full web applications from simple voice or text prompts.
-• AgriSight AI (Agro X) – An integrated ag-tech assistant combining computer vision, satellite data, and multilingual voice AI to deliver comprehensive crop diagnostics and farmer assistance.
-• Hyperlocal Fashion Platform (Current Focus) – Developing a commerce ecosystem that connects nearby fashion stores with customers through location-based discovery and efficient delivery systems.
-• Reselling App- build it.
-• Community Builder – Created and scaled a large student-focused technology community.
+[Project guide](https://ankushsingh21123-blip.github.io/About-me/)
 
-Skills 🧠
+- [DaySpark](https://dayspark-pwa.netlify.app/) - Organize your day and come back to it after a reload. Plans stay in this browser. [Source](https://github.com/ankushsingh21123-blip/dayspark)
+- [DevBoard](https://devboard-iota-seven.vercel.app/) - Explore how a team tracks tasks and progress across projects. [Source](https://github.com/ankushsingh21123-blip/devboard)
+- [Casano journal](https://ankushsingh21123-blip.github.io/casano-blog/) - Search the archive and read about building a local fashion storefront. [Source](https://github.com/ankushsingh21123-blip/casano-blog)
+
+## More projects
+
+- Axon – A drone mapping platform leveraging photogrammetry and autonomous computer vision to generate 3D digital twins for structural anomaly detection.
+- Viber AI – Exploring how agents could turn voice or text prompts into web applications.
+- AgriSight AI (Agro X) – An integrated ag-tech assistant combining computer vision, satellite data, and multilingual voice AI to deliver comprehensive crop diagnostics and farmer assistance.
+- Hyperlocal Fashion Platform (Current Focus) – Developing a commerce ecosystem that connects nearby fashion stores with customers through location-based discovery and efficient delivery systems.
+- Reselling App- build it.
+- Community Builder – Created and scaled a large student-focused technology community.
+
+## Skills 🧠
 Technical:
 
-• AI Agent Development
-• Multi-Agent Systems
-• LLM-based Architecture
-• SaaS System Design
-• Hyperlocal Commerce Architecture
-• Web and App Development
-• Computer Vision
-• Robotics Integration
+- AI Agent Development
+- Multi-Agent Systems
+- LLM-based Architecture
+- SaaS System Design
+- Hyperlocal Commerce Architecture
+- Web and App Development
+- Computer Vision
+- Robotics Integration
 
 Creative and Leadership:
 
-• Content Creation
-• Creativity and Product Ideation
-• Startup Building
-• Rapid Prototyping
-• Community Building
+- Content Creation
+- Creativity and Product Ideation
+- Startup Building
+- Rapid Prototyping
+- Community Building
 
-Open to Collaborate On 🤝
-• AI-driven web and app development
-• Multi-agent systems
-• Cloud automation and scalable AI workflows
-• Robotics projects focused on productivity
-• E-commerce and quick commerce platforms
-• Digitizing startup ideas and transforming traditional offline businesses into organized, technology-driven systems
-• Converting unorganized markets into structured, scalable digital ecosystems Looking For Opportunities In
-• Scaling AI infrastructures
-• Real-time cloud inference optimization for hardware
-• Expanding SaaS systems to production scale
+## Open to Collaborate On 🤝
+- AI-driven web and app development
+- Multi-agent systems
+- Cloud automation and scalable AI workflows
+- Robotics projects focused on productivity
+- E-commerce and quick commerce platforms
+- Digitizing startup ideas and transforming traditional offline businesses into organized, technology-driven systems
+- Converting unorganized markets into structured, scalable digital ecosystems
 
-Languages:
+## Looking For Opportunities In
 
-• Hindi
-• English
-• Telugu
-• Kannada
+- Scaling AI infrastructures
+- Real-time cloud inference optimization for hardware
+- Expanding SaaS systems to production scale
 
-Social 🌐
+## Languages:
+
+- Hindi
+- English
+- Telugu
+- Kannada
+
+## Social 🌐
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ankushsingh21123@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ankush-singh-8b43b3388/)
@@ -117,9 +128,3 @@ Tech Stack:
 ![AI Development](https://img.shields.io/badge/AI_Development-0A66C2?style=for-the-badge)
 ![Agentic AI](https://img.shields.io/badge/Agentic_AI-6A5ACD?style=for-the-badge)
 ![Vibe Coding](https://img.shields.io/badge/Vibe_Coding-FF1493?style=for-the-badge)
-
-📊 GitHub Stats:
-
-![](https://github-readme-stats.vercel.app/api?username=yourgithubusername&theme=tokyonight&hide_border=false)
-![](https://github-readme-streak-stats.herokuapp.com/?user=yourgithubusername&theme=tokyonight&hide_border=false)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=yourgithubusername&theme=tokyonight&hide_border=false&layout=compact)
